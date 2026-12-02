@@ -47,10 +47,15 @@ cloned. The command exits 1 when any fixture's result differs from its
 expected outcome. On its first run, `go run` downloads the module and the
 modules listed in [`go.mod`](go.mod).
 
-`@latest` fetches the commit on `main` that the Go module proxy reports as
-latest; [Which version `go run` fetches](docs/running-the-verifiers.md#which-version-go-run-fetches)
-says which version Go names it by and how to run the verifier and fixtures of
-one commit instead.
+`@latest` resolves to the newest Go version tag of this repository that the
+Go module proxy reports, and while there is none, to a pseudo-version of the
+commit on `main` that the proxy reports as latest.
+
+`@<commit>` in place of `@latest` still runs the verifier and fixtures of one
+commit: `cmd/atx-verify@<commit>` from `f71a219` on, and
+`verifiers/go@<commit>` for `ea4b485` or a later commit.
+[Which version `go run` fetches](docs/running-the-verifiers.md#which-version-go-run-fetches)
+says which version Go names each by.
 
 The suite does not check `contentHash` against an agent binary, transparency
 log inclusion, build attestations or the content of behavioral profiles;
