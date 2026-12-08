@@ -1736,7 +1736,10 @@ const usage = `usage: atx-verify [fixture.json|dir]...
 // <module>/cmd/atx-verify@<version>`, the version is the one go run resolved:
 // the highest Go version tag for @latest, and for @<commit> the commit's Go
 // version tag, or a pseudo-version naming the commit when the commit carries
-// no Go version tag, a tag named for a semantic version. A build from a
+// no Go version tag, a tag named for a semantic version. Until the
+// repository carries its first Go version tag, v0.1.0, whose changes the
+// v0.1.0 sections of CHANGELOG.md list, both resolve to a pseudo-version
+// naming a commit, as that file's opening paragraph says. A build from a
 // checkout or a source archive can record (devel) instead;
 // docs/running-the-verifiers.md says which builds do. After (devel) the line
 // names the commit the vcs.revision build setting records, adding "with

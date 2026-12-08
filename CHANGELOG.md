@@ -1,15 +1,17 @@
 # Changelog
 
-This repository carries no Go version tag yet: the section `v0.1.0` lists
-the changes its first Go version tag, `v0.1.0`, is to carry, and the
-section below it, named for commit `e2f9dc4`, lists the fixtures that
-commit changed. Until that tag exists, a consumer pins this repository at a
-commit. Changes to an existing fixture's credential, signatures, verifier
-state or expected outcome are listed here whenever one lands;
-[`docs/versioning.md`](docs/versioning.md) "Versioning and stability" says
-they should not.
+This repository carries no Go version tag yet. The two sections headed
+`v0.1.0` list the changes its first Go version tag, `v0.1.0`, is to carry:
+the first those that landed from commit `88615df` (#316) on, the second
+those before it. The section below them, named for commit `e2f9dc4`, lists
+the fixtures that commit changed. Until that tag exists, a consumer pins
+this repository at a commit, and `go run` resolves `@latest` or `@<commit>`
+to a pseudo-version naming the commit. Changes to an existing fixture's
+credential, signatures, verifier state or expected outcome are listed here
+whenever one lands; [`docs/versioning.md`](docs/versioning.md) "Versioning
+and stability" says they should not.
 
-## [Unreleased]
+## v0.1.0
 
 ### Added
 
